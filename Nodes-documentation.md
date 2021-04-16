@@ -3,7 +3,7 @@
 These set of nodes are used to modify matrices. It mimics effector system of cinema 4D.
 ### 1.1 Formula Effex:
 
-This node modifies matrices based on given formula. There are certain predefined functions, operators and variables to make formula.
+This node modifies matrices based on given formula. There are certain predefined functions, operators and variables are available to make variety of formulas.
 
 ```
 Inputs:
