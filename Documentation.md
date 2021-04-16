@@ -27,7 +27,8 @@ Advanced Node Settings:
 Supported functions:
     - abs(x),sqrt(x),cbrt(x),round(x),floor(x),ceil(x),trunc(x),
       clamp(x),exp(x),log(x),radians(x),degrees(x),sin(x),cos(x),tan(x),
-      asin(x),acos(x),atan(x),atan2(x,y),mod(x,y),pow(x,y),rem(x,y),max(x,y),min(x,y),copysign(x,y),dist(x,y)
+      asin(x),acos(x),atan(x),atan2(x,y),mod(x,y),pow(x,y),rem(x,y),max(x,y),
+      min(x,y),copysign(x,y),dist(x,y)
 Supported operators:
     - '+' (add),'-' (sub),'*' (mul),'**' (pow),'/' (div),'%' (mod)
 Supported constants and variables:
