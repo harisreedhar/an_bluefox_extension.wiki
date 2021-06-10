@@ -39,7 +39,7 @@ Supported constants and variables:
 ![formula effex](https://i.ibb.co/x5rhVHP/formula-effex-preview-01.gif)
 
 
-### 1.2 Formula Effex:
+### 1.2 Inheritance Effex:
 
 This node mixes matrices with given translation, rotation and scale based on falloff.
 
@@ -60,3 +60,50 @@ Advanced Node Settings:
 ```
 - Example
 ![inheritance effex](https://i.ibb.co/hgLMyxv/inheritance-effex-preview-01.gif)
+
+
+### 1.3 Step Effex:
+
+This node create step effect or linear gradient to matrices with given translation, rotation and scale.
+
+```
+Inputs:
+    - Matrices - The matrices to offset.
+    - Falloff - A falloff to use as a factor.
+    - Translation - The offset translation vector.
+    - Rotation - The offset rotation euler.
+    - Scale - The offset scale vector.
+Outputs:
+    - Matrices - The new matrices after step effect is applied.
+    - Values - List of floats produced by step effex.
+Advanced Node Settings:
+    - Mix Type (Add|Multiply|Max|Min) - falloff mix type
+```
+- Example
+![step effex](https://i.ibb.co/6HPsMLL/step-effex-preview-01.gif)
+
+
+
+### 1.3 Time Effex:
+
+This node create continuous translation, rotation or scale to given matrices.
+
+```
+Inputs:
+    - Matrices - The matrices to offset.
+    - Time - Animation time.
+    - Infinite - If enabled the effect continues even after given duration.
+    - Duration - Animation duration.
+    - Speed - speed multiplier
+    - Falloff - A falloff to use as a factor.
+    - Translation - The offset translation vector.
+    - Rotation - The offset rotation euler.
+    - Scale - The offset scale vector.
+Outputs:
+    - Matrices - The new matrices after step effect is applied.
+    - Values - List of floats produced by step effex.
+Advanced Node Settings:
+    - Mix Type (Add|Multiply|Max|Min) - falloff mix type
+```
+- Example
+![time effex](https://i.ibb.co/2NPXCBp/time-effex-preview-01.gif)
