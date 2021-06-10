@@ -100,8 +100,8 @@ Inputs:
     - Rotation - The offset rotation euler.
     - Scale - The offset scale vector.
 Outputs:
-    - Matrices - The new matrices after step effect is applied.
-    - Values - List of floats produced by step effex.
+    - Matrices - The new matrices after time effect is applied.
+    - Values - List of floats produced by time effex.
 Advanced Node Settings:
     - Mix Type (Add|Multiply|Max|Min) - falloff mix type
 ```
