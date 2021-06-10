@@ -35,4 +35,28 @@ Supported constants and variables:
     - pi,tau,e
     - id,count,frame,px,py,pz,rx,ry,rz,sx,sy,sz,falloff
 ```
+- Example
+![formula effex](https://i.ibb.co/x5rhVHP/formula-effex-preview-01.gif)
 
+
+### 1.2 Formula Effex:
+
+This node mixes matrices with given translation, rotation and scale based on falloff.
+
+```
+Inputs:
+    - Matrices - The matrices to mix.
+    - Falloff - A falloff to use as a factor.
+    - Translation - The offset translation vector.
+    - Rotation - The offset rotation euler.
+    - Scale - The offset scale vector.
+Outputs:
+    - Matrices - The new matrices after inheritance effect is applied.
+    - Values - List of floats produced by inheritance effex.
+Advanced Node Settings:
+    - Matrices & Components (default)
+    - Matrices & Matrices
+    - Vectors & Vectors
+```
+- Example
+![inheritance effex](https://i.ibb.co/hgLMyxv/inheritance-effex-preview-01.gif)
