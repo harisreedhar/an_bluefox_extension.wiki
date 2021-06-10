@@ -84,7 +84,7 @@ Advanced Node Settings:
 
 
 
-### 1.3 Time Effex:
+### 1.4 Time Effex:
 
 This node create continuous translation, rotation or scale to given matrices.
 
